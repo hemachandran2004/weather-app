@@ -1,0 +1,93 @@
+.react-select-async-paginate__control {
+    background-color: rgba(255, 255, 255, 0.95);
+    border: 2px solid #667eea;
+    border-radius: 12px;
+    padding: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+    min-height: 50px;
+}
+
+.react-select-async-paginate__control:hover {
+    border-color: #764ba2;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.react-select-async-paginate__control--is-focused {
+    border-color: #764ba2;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    background-color: rgba(255, 255, 255, 0.98);
+}
+
+.react-select-async-paginate__input-container {
+    color: #333;
+}
+
+.react-select-async-paginate__input {
+    color: #333;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.react-select-async-paginate__placeholder {
+    color: #999;
+    font-weight: 500;
+}
+
+.react-select-async-paginate__single-value {
+    color: #333;
+    font-weight: 500;
+}
+
+.react-select-async-paginate__menu {
+    background-color: rgba(255, 255, 255, 0.98);
+    border: 2px solid #667eea;
+    border-radius: 12px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    margin-top: 8px;
+    z-index: 1000;
+    backdrop-filter: blur(10px);
+}
+
+.react-select-async-paginate__option {
+    padding: 12px 16px;
+    color: #333;
+    background-color: transparent;
+    transition: all 0.2s ease;
+    font-weight: 500;
+    border-bottom: 1px solid rgba(102, 126, 234, 0.05);
+}
+
+.react-select-async-paginate__option:hover {
+    background-color: rgba(102, 126, 234, 0.1);
+    color: #667eea;
+}
+
+.react-select-async-paginate__option--is-selected {
+    background-color: rgba(102, 126, 234, 0.2);
+    color: #667eea;
+    font-weight: 600;
+}
+
+.react-select-async-paginate__option--is-focused {
+    background-color: rgba(102, 126, 234, 0.15);
+    color: #667eea;
+}
+
+.react-select-async-paginate__group-heading {
+    padding: 8px 16px;
+    color: #764ba2;
+    font-weight: 700;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.react-select-async-paginate__loading-message,
+.react-select-async-paginate__no-options-message {
+    padding: 12px 16px;
+    color: #999;
+    font-weight: 500;
+}
+
